@@ -11,12 +11,6 @@ Tools Used
 - OWASP crAPI
 - Kali Linux
 
-Security Areas Assessed
-
-- Broken Object Level Authorization (BOLA)
-- Rate Limiting
-- Mass Assignment
-
 Assessment Activities
 
 - Manual API security testing
