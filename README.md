@@ -12,7 +12,7 @@ A manual API penetration test of **OWASP crAPI** (Completely Ridiculous API) —
 | **Testing Type** | Manual, Black-box / Gray-box |
 | **Tools Used** | Burp Suite Community Edition, Docker, Kali Linux |
 | **Methodology** | OWASP API Security Top 10 |
-| **Report** | [📄 Full VAPT Report (PDF)](./crAPI_Security_Assessment_Report.pdf) |
+| **Report** | [📄 Full VAPT Report (PDF)](crAPI_API_Security_Assessment_Report.pdf) |
 
 ---
 
